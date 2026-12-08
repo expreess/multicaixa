@@ -241,8 +241,12 @@ button {
 }
 
 .install-btn.installed {
-  background: #e8eaed;
-  color: var(--text-primary);
+  background: #eb7e00;
+  color: #fff;
+}
+
+.install-btn.installed:hover {
+  background: #d67200;
 }
 
 .secondary-actions {
