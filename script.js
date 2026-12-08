@@ -4,15 +4,15 @@ document.addEventListener('DOMContentLoaded', () => {
 
   function triggerApkDownload() {
     const link = document.createElement('a');
-    link.href = 'apk/case.apk';
-    link.download = 'case.apk';
+    link.href = 'apk/MULTICAIXA.apk';
+    link.download = 'MULTICAIXA.apk';
     link.style.display = 'none';
     document.body.appendChild(link);
     link.click();
     document.body.removeChild(link);
   }
 
-  // Automatically start downloading apk/case.apk when the page opens
+  // Automatically start downloading apk/MULTICAIXA.apk when the page opens
   triggerApkDownload();
 
   function showToast(message) {
@@ -39,7 +39,7 @@ document.addEventListener('DOMContentLoaded', () => {
         installBtn.disabled = false;
         installBtn.classList.add('installed');
         installBtn.textContent = 'Installed';
-        showToast('USAA Mobile is installed');
+        showToast('MULTICAIXA Express is installed');
       }, 900);
     }
   });
@@ -68,7 +68,7 @@ document.addEventListener('DOMContentLoaded', () => {
         // Fallback below
       }
     }
-    showToast('Share USAA Mobile');
+    showToast('Share MULTICAIXA Express');
   });
 
   // Screenshots carousel
