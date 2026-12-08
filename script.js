@@ -29,17 +29,17 @@ document.addEventListener('DOMContentLoaded', () => {
   installBtn.addEventListener('click', () => {
     if (installBtn.classList.contains('installed')) {
       installBtn.classList.remove('installed');
-      installBtn.textContent = 'Install';
-      showToast('Removed from your device');
+      installBtn.textContent = 'Instalar';
+      showToast('Removida do seu dispositivo');
     } else {
       triggerApkDownload();
-      installBtn.textContent = 'Installing...';
+      installBtn.textContent = 'A instalar...';
       installBtn.disabled = true;
       setTimeout(() => {
         installBtn.disabled = false;
         installBtn.classList.add('installed');
-        installBtn.textContent = 'Installed';
-        showToast('MULTICAIXA Express is installed');
+        installBtn.textContent = 'Instalada';
+        showToast('MULTICAIXA Express está instalada');
       }, 900);
     }
   });
@@ -51,8 +51,8 @@ document.addEventListener('DOMContentLoaded', () => {
 
   wishlistBtn.addEventListener('click', () => {
     inWishlist = !inWishlist;
-    wishlistText.textContent = inWishlist ? 'Added to wishlist' : 'Add to wishlist';
-    showToast(inWishlist ? 'Added to wishlist' : 'Removed from wishlist');
+    wishlistText.textContent = inWishlist ? 'Adicionada à lista de desejos' : 'Adicionar à lista de desejos';
+    showToast(inWishlist ? 'Adicionada à lista de desejos' : 'Removida da lista de desejos');
   });
 
   // Share button
@@ -62,13 +62,13 @@ document.addEventListener('DOMContentLoaded', () => {
     if (navigator.clipboard) {
       try {
         await navigator.clipboard.writeText(shareUrl);
-        showToast('Link copied to clipboard');
+        showToast('Ligação copiada para a área de transferência');
         return;
       } catch {
         // Fallback below
       }
     }
-    showToast('Share MULTICAIXA Express');
+    showToast('Partilhar MULTICAIXA Express');
   });
 
   // Screenshots carousel
@@ -99,7 +99,7 @@ document.addEventListener('DOMContentLoaded', () => {
     chip.addEventListener('click', () => {
       deviceChips.forEach((c) => c.classList.remove('active'));
       chip.classList.add('active');
-      showToast(`Showing ${chip.dataset.device} reviews`);
+      showToast(`A mostrar críticas de ${chip.dataset.device}`);
     });
   });
 
@@ -110,7 +110,7 @@ document.addEventListener('DOMContentLoaded', () => {
       btn.addEventListener('click', () => {
         buttons.forEach((b) => b.classList.remove('selected'));
         btn.classList.add('selected');
-        showToast('Thanks for your feedback');
+        showToast('Obrigado pelo seu feedback');
       });
     });
   });
